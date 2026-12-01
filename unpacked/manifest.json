@@ -1,0 +1,48 @@
+{
+  "model": "X-E3",
+  "slug": "x-e3",
+  "processor": "Unknown",
+  "file": "FWUP0014.DAT",
+  "version": "1.50",
+  "kind": 5,
+  "status": "CFW-FULL",
+  "sha256": "28a7786ee3cd86b44d714daaa19f82e0d61710798cffd0fa142c1a960a67830d",
+  "streams": [
+    {
+      "file": "stream_00_0x230268.bin",
+      "offsetHex": "0x230268",
+      "wordBits": 32,
+      "baseHex": "0xb51000",
+      "entryHex": "0xd03374",
+      "gzName": "stream_00_0x230268.c.gz",
+      "funcs": 1
+    },
+    {
+      "file": "stream_01_0x470268.bin",
+      "offsetHex": "0x470268",
+      "wordBits": 32,
+      "baseHex": "0x1417000",
+      "entryHex": "0x141dd58",
+      "gzName": "stream_01_0x470268.c.gz",
+      "funcs": 1
+    },
+    {
+      "file": "stream_02_0x35426a8.bin",
+      "offsetHex": "0x35426a8",
+      "wordBits": 32,
+      "baseHex": "0xb51000",
+      "entryHex": "0xd03454",
+      "gzName": "stream_02_0x35426a8.c.gz",
+      "funcs": 1
+    },
+    {
+      "file": "stream_03_0x37826a8.bin",
+      "offsetHex": "0x37826a8",
+      "wordBits": 32,
+      "baseHex": "0x1417000",
+      "entryHex": "0x1424088",
+      "gzName": "stream_03_0x37826a8.c.gz",
+      "funcs": 1
+    }
+  ]
+}
